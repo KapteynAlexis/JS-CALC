@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: url(/JS-CALC/calc.jpg);
+  color: #000001 ;
+  line-height: 1.6;
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  border: 0;
+  padding: 0;
+  
+}
+header {
+  text-align: center;
+  padding: 20px 10px;
+  background: #000001;
+  border-bottom:0;
+}
+header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #f1b901;}
+
+.main {
+  max-width: 550px;
+  margin: 20px auto;
+  margin-top: 60px;
+  background: #f1b90199;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.submit{
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #000001;
+  color: #f1b901;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.submit:hover{
+transition: ease 0.5s;
+background: #af8500;
+color:#000001
+}
+
+.form-group{
+    font-size: 25px;
+    font-weight: 700;
+}
+input{
+    border: 0;
+    background: transparent;
+    font-size: 20px;
+    width: 100%;
+    font-weight: 600;
+    color: #000001;
+}
+select{
+    border: 0;
+    background:transparent;
+    font-size: 20px;
+    width: 100%;
+    font-weight: 600;
+    color: #00000180;
+}
+input::placeholder{
+    color: #00000180;
+}
+.result{
+    border: 0;
+    background: #000001;
+    font-size: 40px;
+    width: 100%;
+    font-weight: 600;
+    color: #af8500;
+
+}
+
+@media(max-width: 350px){
+  .main{padding: 10px;}
+  .form-group{font-size: 20px;}
+}
